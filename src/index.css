@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+.container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.editorWrap {
+  width: 500px;
+
+  margin-bottom: 50px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 500px;
+  border: 1px solid #888;
+  border-radius: 4px;
+  background-color: lightgray;
+  color: black;
+  resize: vertical;
+  outline: none;
+}
+.previewWrap {
+  width: 700px;
+  min-height: 500px;
+  overflow: break-word;
+}
+#preview {
+  height: 100%;
+  border: 1px solid #888;
+  border-radius: 4px;
+  background-color: lightgray;
+  color: black;
+}
+
+img {
+  max-width: 300px;
+}
